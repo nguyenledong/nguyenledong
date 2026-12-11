@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE AMOR – Coffee &amp; More | Coffee Roastery &amp; Thủ Công</title>
+  <meta
+    name="description"
+    content="THE AMOR – Coffee & More (Coffee Roastery): Cà phê rang xay thủ công, trà trái cây tươi mỗi ngày, matcha & cacao nguyên bản. Khám phá thực đơn và đặt món nhanh."
+  />
+  <meta name="keywords" content="The Amor, Coffee Roastery, Cà phê muối, Trà ổi hồng, Matcha Latte, Thực đơn quán cà phê" />
+  <meta property="og:title" content="THE AMOR – Coffee & More (Coffee Roastery)" />
+  <meta property="og:description" content="Hương vị nguyên bản – Đánh thức từng giác quan. Khám phá thực đơn cà phê rang xay thủ công và trà trái cây tươi mỗi ngày." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header Sticky -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="THE AMOR – Coffee & More">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="48" height="48" rx="14" fill="#639A58" />
+            <text
+              x="10"
+              y="33"
+              fill="#FFFFFF"
+              font-family="'Plus Jakarta Sans', sans-serif"
+              font-size="28"
+              font-weight="800"
+              letter-spacing="-1"
+            >a</text>
+            <g transform="translate(33, 15)" stroke="#E9F5E5" stroke-width="2.4" stroke-linecap="round">
+              <line x1="0" y1="-5" x2="0" y2="5" />
+              <line x1="-4.33" y1="-2.5" x2="4.33" y2="2.5" />
+              <line x1="4.33" y1="-2.5" x2="-4.33" y2="2.5" />
+            </g>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-title">THE AMOR</span>
+          <span class="logo-subtitle">COFFEE &amp; MORE</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính">
+        <a href="#hero" class="nav-link active">Trang chủ</a>
+        <a href="#story" class="nav-link">Câu chuyện</a>
+        <a href="#menu" class="nav-link">Thực đơn</a>
+        <a href="#space" class="nav-link">Không gian</a>
+        <a href="#contact" class="nav-link">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="order-trigger-btn"
+          id="open-drawer-btn"
+          aria-label="Mở phiếu chọn món"
+          aria-controls="order-drawer"
+          aria-expanded="false"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" />
+            <rect x="9" y="3" width="6" height="4" rx="1" />
+            <path d="M9 12h6" />
+            <path d="M9 16h4" />
+          </svg>
+          <span class="order-trigger-label">Phiếu chọn món</span>
+          <span class="order-count-badge" id="order-count-badge">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Mở menu điều hướng"
+          aria-controls="main-nav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-decor" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>Coffee Roastery · Rang Xay Thủ Công</span>
+          </div>
+          <h1 class="hero-title">
+            Hương vị nguyên bản – <span>Đánh thức từng giác quan</span>
+          </h1>
+          <p class="hero-desc">
+            Tại <strong>THE AMOR – Coffee &amp; More</strong>, mỗi ly đồ uống là sự giao thoa mộc mạc giữa hạt cà phê rang xay thủ công đậm vị và nguồn trái cây tươi mát, pha chế chuẩn gu từng ngày.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#menu" class="btn btn-primary" id="hero-explore-btn">
+              <span>Khám phá Menu</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="hero-bestseller-btn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <span>Món Best-Seller</span>
+            </button>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <span class="highlight-value">100%</span>
+              <span class="highlight-label">Hạt cà phê rang mộc</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="highlight-value">6 Nhóm</span>
+              <span class="highlight-label">27 món nước tươi mới</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="highlight-value">06:00 – 22:00</span>
+              <span class="highlight-label">Mở cửa mỗi ngày</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img
+              src="https://ansapbienhoa.com/wp-content/uploads/2025/02/The-Amor-Cafe-2.jpg"
+              alt="Ly Latte Matcha xanh mát tại THE AMOR An Bình, Biên Hòa"
+              class="hero-img"
+              onerror="handleImgError(this)"
+            />
+            <div class="hero-wood-tag">
+              <span class="wood-tag-clip" aria-hidden="true"></span>
+              <p class="wood-tag-title">Signature Pair</p>
+              <p class="wood-tag-sub">Cà phê Muối &amp; Latte Matcha</p>
+              <span class="wood-tag-price">Từ 25.000 VNĐ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Amor Story -->
+    <section class="story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-images">
+          <div class="story-img-main">
+            <img
+              src="https://ansapbienhoa.com/wp-content/uploads/2025/02/The-Amor-Cafe-1-1.jpg"
+              alt="Dụng cụ pha chế thủ công và bình ủ cà phê tại THE AMOR Biên Hòa"
+              loading="lazy"
+              onerror="handleImgError(this)"
+            />
+          </div>
+          <div class="story-img-accent">
+            <img
+              src="https://ansapbienhoa.com/wp-content/uploads/2025/02/The-Amor-Cafe-3.jpg"
+              alt="Tách cà phê rang mộc trên bàn gỗ tại THE AMOR"
+              loading="lazy"
+              onerror="handleImgError(this)"
+            />
+            <div class="story-roast-badge">
+              <span>Small-Batch</span>
+              <strong>Roastery</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-content">
+          <span class="section-tag">Câu chuyện thương hiệu</span>
+          <h2 class="section-title">Tâm huyết từ mẻ rang mộc đến từng giọt trà tươi</h2>
+          <p class="story-lead">
+            <strong>THE AMOR – Coffee &amp; More</strong> ra đời từ tình yêu dành cho những buổi sáng chậm rãi bên ly cà phê phin truyền thống và không gian xanh mát, thư thái.
+          </p>
+          <p class="story-text">
+            Mỗi mẻ hạt Robusta &amp; Arabica được tuyển chọn kỹ lưỡng và rang xay thủ công theo từng dải nhiệt độ chuẩn xác, giữ trọn hậu vị ngọt thanh và hương thơm gỗ ấm. Song hành cùng đó là quầy trà &amp; sữa chua trái cây tươi được ủ lạnh, sơ chế mới mỗi sáng để giữ trọn vitamin và vị ngọt tự nhiên.
+          </p>
+
+          <div class="story-pillars">
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+                  <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+                  <line x1="6" y1="2" x2="6" y2="4" />
+                  <line x1="10" y1="2" x2="10" y2="4" />
+                  <line x1="14" y1="2" x2="14" y2="4" />
+                </svg>
+              </div>
+              <div>
+                <h3>Rang xay thủ công</h3>
+                <p>Hạt cà phê mộc 100%, không tẩm ướp hương liệu nhân tạo.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </div>
+              <div>
+                <h3>Trái cây &amp; lá trà tươi</h3>
+                <p>Đào giòn, ổi hồng, chanh dây và trà nhài ủ mới mỗi ngày.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <div>
+                <h3>Tùy chỉnh chuẩn gu</h3>
+                <p>Linh hoạt mức đá &amp; độ ngọt theo đúng sở thích riêng của bạn.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="menu-header">
+          <div class="menu-header-text">
+            <span class="section-tag">Bảng thực đơn kẹp gỗ</span>
+            <h2 class="section-title">Thực đơn THE AMOR</h2>
+            <p class="section-subtitle">
+              Chọn danh mục hoặc tìm kiếm nhanh món yêu thích, tùy chỉnh mức đá/đường và lưu vào phiếu chọn món.
+            </p>
+          </div>
+
+          <!-- Live Search -->
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="menu-search-input"
+              placeholder="Tìm tên món (vd: Cà phê muối, Trà ổi, Matcha...)"
+              aria-label="Tìm kiếm món nước"
+              autocomplete="off"
+            />
+            <button type="button" class="search-clear-btn" id="search-clear-btn" aria-label="Xóa từ khóa tìm kiếm" hidden>
+              &times;
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="menu-controls">
+          <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Lọc thực đơn theo danh mục">
+            <!-- Tabs rendered by JS -->
+          </div>
+
+          <button type="button" class="featured-toggle-btn" id="featured-toggle-btn" aria-pressed="false">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <span>Chỉ hiện Best-Seller / Signature</span>
+          </button>
+        </div>
+
+        <div class="menu-meta-bar">
+          <p id="menu-result-count" class="result-count">Đang hiển thị 27 món</p>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menu-grid">
+          <!-- Cards rendered by JS -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="menu-empty" id="menu-empty" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </div>
+          <h3>Chưa tìm thấy món phù hợp</h3>
+          <p>Thử đổi từ khóa hoặc quay lại toàn bộ thực đơn của THE AMOR nhé.</p>
+          <button type="button" class="btn btn-primary" id="reset-filters-btn">Xem tất cả 27 món</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Space Section -->
+    <section class="space-section" id="space">
+      <div class="container">
+        <div class="section-heading-center">
+          <span class="section-tag">Không gian thực tế · An Bình, Biên Hòa</span>
+          <h2 class="section-title">Góc xanh yên bình tại 384 Trần Quốc Toản</h2>
+          <p class="section-subtitle">
+            Những góc nhỏ thân quen của THE AMOR – sự kết hợp hài hòa giữa cây xanh dịu mắt, ánh nắng tự nhiên và bàn gỗ mộc ấm cúng, lý tưởng để trò chuyện, đọc sách hay làm việc.
+          </p>
+        </div>
+
+        <div class="space-gallery">
+          <figure class="space-card space-card-wide">
+            <img
+              src="https://ansapbienhoa.com/wp-content/uploads/2025/02/The-Amor-Cafe-4.jpg"
+              alt="Góc gương cầu lồi check-in và không gian xanh tại THE AMOR An Bình Biên Hòa"
+              loading="lazy"
+              onerror="handleImgError(this)"
+            />
+            <figcaption>
+              <strong>Góc check-in &amp; Khoảng sân xanh</strong>
+              <span>Góc gương cầu lồi đặc trưng tại 384 Trần Quốc Toản, Biên Hòa</span>
+            </figcaption>
+          </figure>
+
+          <figure class="space-card">
+            <img
+              src="https://ansapbienhoa.com/wp-content/uploads/2025/02/The-Amor-Cafe-1-1.jpg"
+              alt="Quầy pha chế thủ công trên nền gỗ mộc tại THE AMOR"
+              loading="lazy"
+              onerror="handleImgError(this)"
+            />
+            <figcaption>
+              <strong>Góc pha chế thủ công</strong>
+              <span>Hương cà phê mộc thơm dịu lan tỏa mỗi sáng</span>
+            </figcaption>
+          </figure>
+
+          <figure class="space-card">
+            <img
+              src="https://ansapbienhoa.com/wp-content/uploads/2025/02/The-Amor-Cafe-5.jpg"
+              alt="Người bạn mèo đáng yêu tại THE AMOR Café Biên Hòa"
+              loading="lazy"
+              onerror="handleImgError(this)"
+            />
+            <figcaption>
+              <strong>Góc chill thân thiện</strong>
+              <span>Không gian gần gũi, đón gió tự nhiên mỗi ngày</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Table Booking Section -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Liên hệ &amp; Đặt bàn</span>
+          <h2 class="section-title">Ghé THE AMOR hoặc đặt trước bàn nhóm</h2>
+          <p class="contact-desc">
+            Dù là một ly cà phê muối mang đi buổi sáng hay buổi hẹn cuối tuần cùng bạn bè, đội ngũ THE AMOR luôn sẵn sàng đón tiếp bạn.
+          </p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <strong>Địa chỉ quán</strong>
+                <p>384 Đường Trần Quốc Toản, Khu phố Bình Đa, P. An Bình, TP. Biên Hòa, Đồng Nai</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div>
+                <strong>Giờ mở cửa</strong>
+                <p>Thứ 2 – Chủ Nhật: 06:00 – 22:00</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <strong>Hotline &amp; Đặt món nhanh</strong>
+                <p>0909 639 458 (Zalo / Call)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking-card" id="booking-form">
+          <div class="booking-card-head">
+            <h3>Đặt bàn giữ chỗ</h3>
+            <span>Xác nhận nhanh trong 5 phút</span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-name">Họ và tên</label>
+              <input type="text" id="booking-name" required placeholder="Nguyễn Minh Anh" />
+            </div>
+            <div class="form-group">
+              <label for="booking-phone">Số điện thoại / Zalo</label>
+              <input type="tel" id="booking-phone" required placeholder="09xx xxx xxx" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-guests">Số lượng khách</label>
+              <select id="booking-guests">
+                <option value="1-2 người">1 – 2 người (Góc làm việc)</option>
+                <option value="3-4 người" selected>3 – 4 người (Bàn gỗ tiêu chuẩn)</option>
+                <option value="5-8 người">5 – 8 người (Bàn nhóm)</option>
+                <option value="Trên 8 người">Trên 8 người (Sân vườn)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="booking-time">Khung giờ dự kiến</label>
+              <input type="time" id="booking-time" value="09:30" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-note">Ghi chú thêm</label>
+            <textarea id="booking-note" rows="2" placeholder="Ví dụ: Chọn bàn gần cửa sổ hoặc có ổ cắm..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Gửi yêu cầu đặt bàn</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo brand-logo-light">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="48" height="48" rx="14" fill="#74AE68" />
+              <text
+                x="10"
+                y="33"
+                fill="#FFFFFF"
+                font-family="'Plus Jakarta Sans', sans-serif"
+                font-size="28"
+                font-weight="800"
+                letter-spacing="-1"
+              >a</text>
+              <g transform="translate(33, 15)" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round">
+                <line x1="0" y1="-5" x2="0" y2="5" />
+                <line x1="-4.33" y1="-2.5" x2="4.33" y2="2.5" />
+                <line x1="4.33" y1="-2.5" x2="-4.33" y2="2.5" />
+              </g>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-title">THE AMOR</span>
+            <span class="logo-subtitle">COFFEE &amp; MORE</span>
+          </span>
+        </a>
+        <p class="footer-tagline">
+          Coffee Roastery · Rang xay thủ công &amp; đồ uống trái cây tươi mỗi ngày. Mộc mạc, xanh mát và gần gũi.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Điều hướng</h4>
+        <ul>
+          <li><a href="#hero">Trang chủ</a></li>
+          <li><a href="#story">Câu chuyện</a></li>
+          <li><a href="#menu">Thực đơn 27 món</a></li>
+          <li><a href="#space">Không gian</a></li>
+          <li><a href="#contact">Đặt bàn &amp; Liên hệ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Thông tin quán</h4>
+        <ul class="footer-meta">
+          <li><strong>Giờ mở cửa:</strong> 06:00 – 22:00 (Hằng ngày)</li>
+          <li><strong>Địa chỉ:</strong> 384 Đường Trần Quốc Toản, An Bình, TP. Biên Hòa, Đồng Nai</li>
+          <li><strong>Hotline:</strong> 0909 639 458</li>
+          <li><strong>Email:</strong> hello@theamorcoffee.vn</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kết nối với THE AMOR</h4>
+        <div class="social-links">
+          <a href="#contact" class="social-pill" aria-label="Facebook THE AMOR">Facebook</a>
+          <a href="#contact" class="social-pill" aria-label="Instagram THE AMOR">Instagram</a>
+          <a href="#contact" class="social-pill" aria-label="Zalo THE AMOR">Zalo OA</a>
+        </div>
+        <p class="footer-note">Nhận đặt giao tận nơi &amp; đặt trước tại quầy.</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 THE AMOR – Coffee &amp; More (Coffee Roastery). Bảo lưu mọi quyền.</p>
+    </div>
+  </footer>
+
+  <!-- Customization Modal -->
+  <div class="modal-backdrop" id="item-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-item-name">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Đóng chi tiết món">&times;</button>
+
+      <div class="modal-body">
+        <div class="modal-image-wrap">
+          <img id="modal-item-img" src="" alt="" onerror="handleImgError(this)" />
+          <span class="modal-badge" id="modal-item-badge" hidden></span>
+        </div>
+
+        <div class="modal-details">
+          <span class="modal-category" id="modal-item-category"></span>
+          <h3 class="modal-title" id="modal-item-name"></h3>
+          <p class="modal-price" id="modal-item-price"></p>
+          <p class="modal-desc" id="modal-item-desc"></p>
+
+          <div class="option-group">
+            <span class="option-label">Chọn mức đá</span>
+            <div class="option-pills" id="ice-options" role="radiogroup" aria-label="Mức đá">
+              <button type="button" class="option-pill" data-ice="Ít đá">Ít đá</button>
+              <button type="button" class="option-pill active" data-ice="Đá vừa">Đá vừa</button>
+              <button type="button" class="option-pill" data-ice="Đá riêng">Đá riêng</button>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <span class="option-label">Chọn mức đường</span>
+            <div class="option-pills" id="sugar-options" role="radiogroup" aria-label="Mức đường">
+              <button type="button" class="option-pill" data-sugar="50% đường">50%</button>
+              <button type="button" class="option-pill active" data-sugar="70% đường">70%</button>
+              <button type="button" class="option-pill" data-sugar="100% đường">100%</button>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <label for="modal-note-input" class="option-label">Ghi chú cho Barista (tùy chọn)</label>
+            <input
+              type="text"
+              id="modal-note-input"
+              class="modal-note-input"
+              placeholder="Ví dụ: Ít sữa đặc, không ống hút nhựa..."
+              maxlength="80"
+            />
+          </div>
+
+          <div class="modal-footer-actions">
+            <div class="qty-stepper" aria-label="Số lượng">
+              <button type="button" id="modal-qty-minus" aria-label="Giảm số lượng">&minus;</button>
+              <span id="modal-qty-value">1</span>
+              <button type="button" id="modal-qty-plus" aria-label="Tăng số lượng">+</button>
+            </div>
+
+            <button type="button" class="btn btn-primary modal-add-btn" id="modal-add-btn">
+              Thêm vào phiếu &middot; <span id="modal-subtotal">0 VNĐ</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Drawer (Phiếu chọn món) -->
+  <div class="drawer-backdrop" id="order-drawer-backdrop" hidden></div>
+  <aside class="order-drawer" id="order-drawer" aria-hidden="true" aria-labelledby="drawer-title">
+    <div class="drawer-header">
+      <div>
+        <span class="drawer-eyebrow">THE AMOR · COFFEE ROASTERY</span>
+        <h3 id="drawer-title">Phiếu chọn món</h3>
+      </div>
+      <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Đóng phiếu chọn món">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="drawer-items-container">
+      <!-- Order items rendered by JS -->
+    </div>
+
+    <div class="drawer-footer" id="drawer-footer">
+      <div class="drawer-customer-box">
+        <label for="order-customer-input">Tên khách / Số bàn (không bắt buộc)</label>
+        <input
+          type="text"
+          id="order-customer-input"
+          placeholder="Ví dụ: Chị Linh - Bàn 04 / Mang đi"
+        />
+      </div>
+
+      <div class="drawer-summary-row">
+        <span>Tổng tạm tính (<span id="drawer-total-qty">0</span> món)</span>
+        <strong id="drawer-total-price">0 VNĐ</strong>
+      </div>
+
+      <div class="drawer-actions">
+        <button type="button" class="btn btn-primary btn-full" id="copy-order-btn">
+          Sao chép phiếu gửi Zalo / Messenger
+        </button>
+        <div class="drawer-secondary-actions">
+          <button type="button" class="btn btn-outline-wood" id="preview-ticket-btn">
+            Xem phiếu đặt tại quầy
+          </button>
+          <button type="button" class="btn btn-ghost-danger" id="clear-order-btn">
+            Xóa hết
+          </button>
+        </div>
+      </div>
+
+      <div class="ticket-preview-box" id="ticket-preview-box" hidden>
+        <div class="ticket-preview-head">
+          <strong>Phiếu tóm tắt đơn THE AMOR</strong>
+          <button type="button" id="close-ticket-preview" aria-label="Ẩn phiếu tóm tắt">&times;</button>
+        </div>
+        <pre id="ticket-preview-text"></pre>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
